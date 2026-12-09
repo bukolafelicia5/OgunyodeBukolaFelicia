@@ -1,0 +1,26 @@
+SEO SETTINGS TO PASTE INTO SYSTEME.IO  (Page Settings > SEO / Meta)
+===================================================================
+Page title (under 65 characters):
+Book Editing, Formatting & Amazon KDP Publishing | Felicia Bukola
+
+Meta description (under 160 characters):
+Professional book editor, formatter and Amazon KDP publishing specialist. Get your manuscript edited, formatted and published, plus nonfiction ghostwriting. Book a free call.
+
+Social share title (Open Graph):  Book Editing, Formatting & Amazon KDP Publishing | Felicia Bukola
+Social share description:         Edited, formatted and published on Amazon KDP. One expert for your whole book journey. Book a free 30-minute strategy call.
+
+Keywords this page is written around (already used naturally in the headings and text):
+book editor, book editing services, book formatting, ebook and paperback formatting, Amazon KDP setup, publish a book on Amazon, self-publishing help, manuscript editing, nonfiction ghostwriting
+
+WHAT IS ALREADY BUILT INTO THE PAGE
+- One clear H1 headline, with keyword headings (H2/H3) in every section
+- A line above the headline that says what you do in 3 seconds: Book Editing, Book Formatting, Amazon KDP Publishing, Ghostwriting
+- A plain-English "Edit it, Format it, Publish it, Ghostwrite it" section right after the headline
+- Trust line under the buttons: 50+ authors helped, 5+ years, free 30-minute strategy call
+- Descriptive text on every image (alt text) for Google Images
+- Search-engine data (schema) for your services, your phone, your LinkedIn and all 10 FAQs, which can earn FAQ rich results in Google
+
+AFTER PUBLISHING
+1. Add your page to Google Search Console (search.google.com/search-console) and request indexing.
+2. Add your website address to your LinkedIn profile and WhatsApp business profile.
+3. Ask each happy author to link to your page from their book page or website.
